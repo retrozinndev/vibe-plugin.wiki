@@ -1,0 +1,1 @@
+You're probably looking for [Vibe Plugin Development docs](/retrozinndev/vibe/wiki/Developing-Plugins).
